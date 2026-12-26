@@ -73,8 +73,7 @@ def fetch_data(url):
 def parse_bus_data(data, limit=2):
     """Parses the bus arrival predictions and returns the best arrival time."""
     if not data:
-        return {"line": "N/A", "destination": "No arrivals", "time_str": "Unknown", "time_sec": 9999}
-
+        return []
     bus_data = sorted([
         p for p in data if p.get('timeToStation', 0) > 0
     ], key=lambda x: x['timeToStation'])
@@ -138,7 +137,7 @@ def draw_image(bus_info, bike_info):
     y_offset += 40
     
     if bus_info:
-        for i, bus_data in enumerate(bus_info[:3]):
+        for i, bus_data in enumerate(bus_info[:4]):
             # bus_data is now a dictionary
             bus_line = bus_data.get('line', 'N/A')
             bus_dest = bus_data.get('destination', 'Unknown')
