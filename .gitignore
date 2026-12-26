@@ -1,0 +1,8 @@
+
+cron.log
+*.log
+
+cron.log
+*.log
+.env
+__pycache__/

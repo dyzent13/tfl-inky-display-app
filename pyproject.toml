@@ -1,0 +1,18 @@
+[project]
+name = "tfl-inky-display-app"
+version = "0.1.0"
+description = "Fetches and displays TfL data on an Inky e-paper display."
+readme = "README.md"
+authors = [
+{ name = "Your Name", email = "your.email@example.com" }
+]
+requires-python = ">=3.9"
+
+dependencies = [
+"requests",
+"Pillow",
+]
+
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
